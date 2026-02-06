@@ -1,0 +1,7 @@
+{
+  "name": "GlassOS (Arch Edition)",
+  "description": "A next-generation, Arch-based web OS simulation featuring a stunning glassmorphism UI, integrated Gemini AI companion (NeuralCore), and advanced power-user shortcuts.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
